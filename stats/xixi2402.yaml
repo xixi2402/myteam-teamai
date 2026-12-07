@@ -1,0 +1,26 @@
+username: xixi2402
+updatedAt: 2026-12-07T08:58:19.821Z
+skills: {}
+interventions:
+  sessions: 1
+  interrupt: 0
+  toolReject: 0
+  correction: 0
+prompts: 1
+tokens:
+  input: 0
+  output: 0
+  cacheRead: 0
+  cacheCreation: 0
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
