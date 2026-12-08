@@ -1,5 +1,5 @@
 username: xixi2402
-updatedAt: 2026-12-07T16:19:08.543Z
+updatedAt: 2026-12-08T02:19:59.159Z
 skills: {}
 interventions:
   sessions: 2
@@ -49,8 +49,8 @@ attended:
 outcomes:
   attended:
     none:
-      sessions: 1
+      sessions: 2
       tokens:
-        input: 0
-        output: 0
+        input: 1139500
+        output: 205963
       interventions: 0
