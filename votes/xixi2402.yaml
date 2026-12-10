@@ -1,0 +1,20 @@
+version: 2
+votes:
+  业绩预告更正中扣非由亏转盈的核对清单-2026-12-10-xssucc:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-10T14:59:02.908Z
+    recalled_session_count: 1
+  TeamAI协作流程文档:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-10T14:59:02.908Z
+    recalled_session_count: 1
+  learnings/业绩预告更正中扣非由亏转盈的核对清单-2026-12-10-xssucc:
+    recalled_count: 0
+    upvoted_count: 1
+    last_recalled_at: ""
+    last_upvoted_at: 2026-12-10T15:01:56.942Z
+deltas: {}
+deliveredSyncIds:
+  - d29e4df7-817e-4227-a093-028659278aa9
