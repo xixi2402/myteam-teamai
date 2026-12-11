@@ -6,9 +6,9 @@ votes:
     last_recalled_at: 2026-12-11T02:00:43.820Z
     recalled_session_count: 1
   TeamAI协作流程文档:
-    recalled_count: 10
+    recalled_count: 12
     upvoted_count: 0
-    last_recalled_at: 2026-12-11T02:00:44.889Z
+    last_recalled_at: 2026-12-11T02:06:24.001Z
     recalled_session_count: 1
   learnings/业绩预告更正中扣非由亏转盈的核对清单-2026-12-10-xssucc:
     recalled_count: 0
@@ -31,9 +31,9 @@ votes:
     last_recalled_at: 2026-12-11T02:00:43.820Z
     recalled_session_count: 1
   securities-announcement-review-sop:
-    recalled_count: 8
+    recalled_count: 10
     upvoted_count: 0
-    last_recalled_at: 2026-12-11T02:00:43.820Z
+    last_recalled_at: 2026-12-11T02:06:24.001Z
     recalled_session_count: 1
   securities-announcement-checks:
     recalled_count: 5
@@ -41,9 +41,9 @@ votes:
     last_recalled_at: 2026-12-11T02:00:42.727Z
     recalled_session_count: 1
   a-share-announcement-risk-review:
-    recalled_count: 1
+    recalled_count: 3
     upvoted_count: 0
-    last_recalled_at: 2026-12-11T02:00:41.093Z
+    last_recalled_at: 2026-12-11T02:06:24.001Z
     recalled_session_count: 1
   api-design-guidelines:
     recalled_count: 1
@@ -120,7 +120,17 @@ votes:
     upvoted_count: 1
     last_recalled_at: ""
     last_upvoted_at: 2026-12-11T02:01:25.170Z
+  code-review-checklist:
+    recalled_count: 2
+    upvoted_count: 0
+    last_recalled_at: 2026-12-11T02:06:24.001Z
+    recalled_session_count: 1
+  goodwill-impairment-risk-review:
+    recalled_count: 2
+    upvoted_count: 0
+    last_recalled_at: 2026-12-11T02:06:24.001Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
   - d29e4df7-817e-4227-a093-028659278aa9
-  - fa2d9fd8-1333-4c61-9c2c-7fe462f9ae18
+  - e369d363-43cd-4029-bb68-66dad1146688
